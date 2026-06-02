@@ -1,0 +1,30 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but can be edited manually by tweaking the settings here.
+
+config_version=5
+
+[application]
+
+config/name="Starfreight"
+config/description="Space logistics economic tycoon"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.2", "Forward Plus")
+config/icon="res://assets/icons/icon.svg"
+
+[autoload]
+
+DataLoader="*res://scripts/autoloads/DataLoader.gd"
+GameState="*res://scripts/autoloads/GameState.gd"
+Economy="*res://scripts/autoloads/Economy.gd"
+SaveManager="*res://scripts/autoloads/SaveManager.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/resizable=true
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

@@ -1,0 +1,43 @@
+{
+  "_comment": "Master balance tuning file. Edit these numbers to adjust game feel.",
+
+  "economy": {
+    "tick_interval_seconds": 3.0,
+    "price_floor_multiplier": 0.3,
+    "price_ceiling_multiplier": 3.5,
+    "supply_pressure_per_unit": 0.005,
+    "demand_pressure_per_unit": 0.005,
+    "price_recovery_rate": 0.02,
+    "market_volatility": 0.015
+  },
+
+  "player": {
+    "starting_balance": 25000,
+    "starting_fuel": 100,
+    "fuel_price": 8
+  },
+
+  "ai_traders": {
+    "count": 3,
+    "starting_balance": 20000,
+    "trade_interval_ticks": 2,
+    "aggression": 0.6,
+    "competence": 0.7
+  },
+
+  "contracts": {
+    "min_reward_multiplier": 1.15,
+    "max_reward_multiplier": 1.45,
+    "time_limit_ticks_min": 10,
+    "time_limit_ticks_max": 30,
+    "penalty_percent": 0.1,
+    "refresh_interval_ticks": 5,
+    "max_active_contracts": 5
+  },
+
+  "progression": {
+    "reputation_per_successful_trade": 1,
+    "reputation_per_contract": 5,
+    "reputation_decay_rate": 0.0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ship_classes": [
+    {
+      "id": "courier",
+      "name": "Type-1 Courier",
+      "description": "Fast, small capacity. Good for high-value low-volume runs.",
+      "base_price": 8000,
+      "cargo_capacity": 20,
+      "speed": 120,
+      "fuel_per_unit_distance": 0.1,
+      "maintenance_cost_per_tick": 2
+    },
+    {
+      "id": "freighter",
+      "name": "Type-2 Freighter",
+      "description": "Workhorse bulk hauler. Slow but high capacity.",
+      "base_price": 22000,
+      "cargo_capacity": 80,
+      "speed": 60,
+      "fuel_per_unit_distance": 0.25,
+      "maintenance_cost_per_tick": 5
+    },
+    {
+      "id": "hauler",
+      "name": "Type-3 Hauler",
+      "description": "Balanced mid-tier vessel.",
+      "base_price": 14000,
+      "cargo_capacity": 45,
+      "speed": 85,
+      "fuel_per_unit_distance": 0.16,
+      "maintenance_cost_per_tick": 3
+    }
+  ],
+  "player_starting_ships": [
+    {
+      "class": "courier",
+      "name": "SF Prospect"
+    }
+  ]
+}

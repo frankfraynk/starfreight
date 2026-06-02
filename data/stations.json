@@ -1,0 +1,68 @@
+{
+  "stations": [
+    {
+      "id": "mining_outpost",
+      "name": "Kepler Mining Outpost",
+      "description": "Asteroid belt extraction facility. Primary ore source.",
+      "position": { "x": -500, "y": -200 },
+      "produces": [
+        { "commodity": "ore", "units_per_tick": 8, "max_stock": 200 }
+      ],
+      "consumes": [],
+      "starting_stock": { "ore": 50 },
+      "price_sensitivity": 0.6
+    },
+    {
+      "id": "refinery",
+      "name": "Hephaestus Refinery",
+      "description": "Converts raw ore into refined metal ingots.",
+      "position": { "x": -150, "y": 300 },
+      "produces": [
+        { "commodity": "metal", "units_per_tick": 4, "ore_per_metal": 2, "max_stock": 150 }
+      ],
+      "consumes": [
+        { "commodity": "ore", "units_per_tick": 8, "max_stock": 200 }
+      ],
+      "starting_stock": { "ore": 20, "metal": 10 },
+      "price_sensitivity": 0.8
+    },
+    {
+      "id": "fabricator",
+      "name": "Vulcan Fabricator",
+      "description": "Manufactures colony components from refined metal.",
+      "position": { "x": 300, "y": -100 },
+      "produces": [
+        { "commodity": "components", "units_per_tick": 2, "metal_per_component": 3, "max_stock": 100 }
+      ],
+      "consumes": [
+        { "commodity": "metal", "units_per_tick": 6, "max_stock": 150 }
+      ],
+      "starting_stock": { "metal": 15, "components": 5 },
+      "price_sensitivity": 0.9
+    },
+    {
+      "id": "colony",
+      "name": "New Carthage Colony",
+      "description": "Growing colony with high demand for infrastructure components.",
+      "position": { "x": 500, "y": 250 },
+      "produces": [],
+      "consumes": [
+        { "commodity": "components", "units_per_tick": 3, "max_stock": 80 }
+      ],
+      "starting_stock": { "components": 10 },
+      "price_sensitivity": 1.2,
+      "demand_growth_rate": 0.001
+    },
+    {
+      "id": "trade_hub",
+      "name": "Meridian Trade Hub",
+      "description": "Central free market. All commodities traded. Prices volatile.",
+      "position": { "x": 50, "y": 0 },
+      "produces": [],
+      "consumes": [],
+      "starting_stock": { "ore": 30, "metal": 20, "components": 8 },
+      "is_free_market": true,
+      "price_sensitivity": 1.5
+    }
+  ]
+}

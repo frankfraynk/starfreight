@@ -1,0 +1,28 @@
+{
+  "commodities": [
+    {
+      "id": "ore",
+      "name": "Raw Ore",
+      "description": "Unprocessed mineral ore from asteroid mining",
+      "base_price": 40,
+      "volume_per_unit": 2.0,
+      "mass_per_unit": 3.0
+    },
+    {
+      "id": "metal",
+      "name": "Refined Metal",
+      "description": "Processed metal ingots ready for fabrication",
+      "base_price": 120,
+      "volume_per_unit": 1.5,
+      "mass_per_unit": 4.0
+    },
+    {
+      "id": "components",
+      "name": "Fabricated Components",
+      "description": "Manufactured parts for colony infrastructure",
+      "base_price": 350,
+      "volume_per_unit": 1.0,
+      "mass_per_unit": 1.5
+    }
+  ]
+}
