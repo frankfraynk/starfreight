@@ -1,5 +1,7 @@
 extends Node
 
+const AITraderScript = preload("res://scripts/entities/AITrader.gd")
+
 @onready var star_map: Node2D = $StarMap
 @onready var market_panel: Control = $UI/MarketPanel
 @onready var hud: Control = $UI/HUD
@@ -22,7 +24,7 @@ func _init_ai_traders() -> void:
 	var classes = DataLoader.ship_classes.keys()
 
 	for i in count:
-		var trader = AITrader.new()
+		var trader = AITraderScript.new()
 		trader.setup("ai_%d" % i, starting_balance, classes[i % classes.size()])
 		add_child(trader)
 		_ai_traders.append(trader)
