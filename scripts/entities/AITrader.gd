@@ -1,3 +1,4 @@
+class_name AITrader
 extends Node
 
 var trader_id: String = ""

@@ -37,7 +37,7 @@ func _load_json(path: String) -> Dictionary:
 		return {}
 	return parsed
 
-func get_balance(key: String, subkey: String = "") -> Variant:
+func get_balance(key: String, subkey: String = "", default: Variant = null) -> Variant:
 	if subkey == "":
-		return balance.get(key)
-	return balance.get(key, {}).get(subkey)
+		return balance.get(key, default)
+	return balance.get(key, {}).get(subkey, default)

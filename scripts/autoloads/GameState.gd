@@ -51,7 +51,7 @@ func _build_station(data: Dictionary) -> Dictionary:
 
 func _process(delta: float) -> void:
 	_tick_timer += delta
-	var tick_interval = DataLoader.get_balance("economy", "tick_interval_seconds")
+	var tick_interval: float = DataLoader.get_balance("economy", "tick_interval_seconds", 3.0)
 	if _tick_timer >= tick_interval:
 		_tick_timer -= tick_interval
 		_do_tick()

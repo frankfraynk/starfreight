@@ -4,9 +4,9 @@ signal trade_requested(station_id: String, commodity_id: String, quantity: int, 
 
 @onready var station_name_label: Label = $Header/StationName
 @onready var commodity_list: VBoxContainer = $ScrollContainer/CommodityList
-@onready var quantity_spinbox: SpinBox = $TradeControls/QuantitySpinBox
-@onready var buy_button: Button = $TradeControls/BuyButton
-@onready var sell_button: Button = $TradeControls/SellButton
+@onready var quantity_spinbox: SpinBox = $TradeControls/QtyRow/QuantitySpinBox
+@onready var buy_button: Button = $TradeControls/BtnRow/BuyButton
+@onready var sell_button: Button = $TradeControls/BtnRow/SellButton
 @onready var selected_label: Label = $TradeControls/SelectedLabel
 
 var current_station_id: String = ""
@@ -105,4 +105,4 @@ func _on_sell_pressed() -> void:
 		_show_error(result["error"])
 
 func _show_error(msg: String) -> void:
-	$TradeControls/SelectedLabel.text = "ERROR: %s" % msg.to_upper()
+	selected_label.text = "ERROR: %s" % msg.to_upper()
